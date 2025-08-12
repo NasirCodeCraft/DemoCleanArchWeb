@@ -1,0 +1,8 @@
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.MVC\obj\Debug\net9.0\CleanArchitectureDemo.MVC.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.MVC\obj\Debug\net9.0\CleanArchitectureDemo.MVC.AssemblyInfoInputs.cache
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.MVC\obj\Debug\net9.0\CleanArchitectureDemo.MVC.AssemblyInfo.cs
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.MVC\obj\Debug\net9.0\CleanArchitectureDemo.MVC.csproj.CoreCompileInputs.cache
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.MVC\obj\Debug\net9.0\CleanArchitectureDemo.MVC.MvcApplicationPartsAssemblyInfo.cache
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.MVC\obj\Debug\net9.0\CleanArchitectureDemo.MVC.RazorAssemblyInfo.cache
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.MVC\obj\Debug\net9.0\CleanArchitectureDemo.MVC.RazorAssemblyInfo.cs
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.MVC\obj\Debug\net9.0\CleanArchitectureDemo.MVC.sourcelink.json

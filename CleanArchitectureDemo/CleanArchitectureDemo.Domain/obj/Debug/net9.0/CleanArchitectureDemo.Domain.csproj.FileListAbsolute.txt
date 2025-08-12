@@ -1,0 +1,12 @@
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\bin\Debug\net9.0\CleanArchitectureDemo.Domain.deps.json
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\bin\Debug\net9.0\CleanArchitectureDemo.Domain.dll
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\bin\Debug\net9.0\CleanArchitectureDemo.Domain.pdb
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net9.0\CleanArchitectureDemo.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net9.0\CleanArchitectureDemo.Domain.AssemblyInfoInputs.cache
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net9.0\CleanArchitectureDemo.Domain.AssemblyInfo.cs
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net9.0\CleanArchitectureDemo.Domain.csproj.CoreCompileInputs.cache
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net9.0\CleanArchitectureDemo.Domain.sourcelink.json
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net9.0\CleanArchitectureDemo.Domain.dll
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net9.0\refint\CleanArchitectureDemo.Domain.dll
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net9.0\CleanArchitectureDemo.Domain.pdb
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.Domain\obj\Debug\net9.0\ref\CleanArchitectureDemo.Domain.dll

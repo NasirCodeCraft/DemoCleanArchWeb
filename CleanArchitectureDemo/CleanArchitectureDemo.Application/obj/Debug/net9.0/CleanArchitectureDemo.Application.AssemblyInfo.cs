@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CleanArchitectureDemo.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5d1df455a67eb8d2eb3b5d5a3b4da59c8866d876")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a7ab25d5f314842276e048f9c4fd151dda8a59fb")]
 [assembly: System.Reflection.AssemblyProductAttribute("CleanArchitectureDemo.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CleanArchitectureDemo.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

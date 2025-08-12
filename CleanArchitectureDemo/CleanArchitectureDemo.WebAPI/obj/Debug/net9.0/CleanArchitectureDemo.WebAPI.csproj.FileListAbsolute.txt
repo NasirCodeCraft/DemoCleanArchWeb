@@ -1,0 +1,6 @@
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.WebAPI\obj\Debug\net9.0\CleanArchitectureDemo.WebAPI.csproj.AssemblyReference.cache
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.WebAPI\obj\Debug\net9.0\CleanArchitectureDemo.WebAPI.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.WebAPI\obj\Debug\net9.0\CleanArchitectureDemo.WebAPI.AssemblyInfoInputs.cache
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.WebAPI\obj\Debug\net9.0\CleanArchitectureDemo.WebAPI.AssemblyInfo.cs
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.WebAPI\obj\Debug\net9.0\CleanArchitectureDemo.WebAPI.csproj.CoreCompileInputs.cache
+D:\DotNet\DemoCleanArchWeb\CleanArchitectureDemo\CleanArchitectureDemo.WebAPI\obj\Debug\net9.0\CleanArchitectureDemo.WebAPI.sourcelink.json
